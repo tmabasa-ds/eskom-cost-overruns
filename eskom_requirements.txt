@@ -1,0 +1,9 @@
+pandas
+matplotlib
+seaborn
+plotly
+notebook
+requests
+openpyxl
+beautifulsoup4
+lxml
